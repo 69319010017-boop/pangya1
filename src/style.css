@@ -57,7 +57,27 @@ canvas {
 .top-left-group {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   gap: 6px;
+}
+
+.brand-logo-card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.93);
+  border: 1.5px solid rgba(160, 212, 255, 0.85);
+  border-radius: 10px;
+  padding: 6px 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.38);
+}
+
+.brand-logo-img {
+  display: block;
+  height: 46px;
+  width: auto;
+  max-width: 210px;
+  object-fit: contain;
 }
 
 .course-badge {

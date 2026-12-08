@@ -1,5 +1,6 @@
 import { ClubDef, SpecialShotType, SpinInput, SurfaceType, WindState } from '../types/golf';
 import { SwingGauge } from './SwingGauge';
+import logoUrl from '../../logo.png';
 
 const SURFACE_LABEL_TH: Record<SurfaceType, string> = {
   tee: 'แท่นที',
@@ -66,6 +67,9 @@ export class HUD {
       <!-- Top Bar -->
       <div class="hud-top-bar">
         <div class="top-left-group">
+          <div class="brand-logo-card">
+            <img src="${logoUrl}" alt="RYTC Rayong Technical College" class="brand-logo-img" />
+          </div>
           <div class="course-badge">
             <span class="course-name">❄️ ไอซ์สปา</span>
             <span>หลุม 1 / พาร์ 3</span>
